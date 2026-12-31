@@ -1,0 +1,189 @@
+/* ==========================================
+   GLOBAL RESET & BASE STYLES
+   ========================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f8fafc;
+  padding: 20px;
+}
+
+header {
+  width: 100%;
+  max-width: 600px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #f1f5f9;
+}
+
+/* ==========================================
+   UPLOAD PAGE (index1.html)
+   ========================================== */
+#quizFile {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  background: #0f172a;
+  color: #cbd5e1;
+  border: 2px dashed #475569;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+#quizFile:hover {
+  border-color: #38bdf8;
+}
+
+#quizFile::file-selector-button {
+  background: #38bdf8;
+  color: #0f172a;
+  border: none;
+  padding: 8px 16px;
+  margin-right: 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#quizFile::file-selector-button:hover {
+  background: #7dd3fc;
+}
+
+/* ==========================================
+   BUTTONS (#uploadBtn, #nxt, #marknxt)
+   ========================================== */
+button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.2s ease, opacity 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+#uploadBtn {
+  width: 100%;
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+#uploadBtn:hover {
+  background: #7dd3fc;
+}
+
+/* Action buttons container on quiz.html */
+header > section:last-of-type {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+#nxt {
+  background: #22c55e;
+  color: #052e16;
+  text-transform: capitalize;
+}
+
+#nxt:hover {
+  background: #4ade80;
+}
+
+#marknxt {
+  background: #f59e0b;
+  color: #451a03;
+  text-transform: capitalize;
+}
+
+#marknxt:hover {
+  background: #fbbf24;
+}
+
+/* ==========================================
+   QUIZ PAGE (quiz.html)
+   ========================================== */
+.quiz-box {
+  text-align: left;
+}
+
+.question h2 {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  margin-bottom: 24px;
+  color: #f8fafc;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option {
+  padding: 14px 18px;
+  background: #0f172a;
+  border: 1.5px solid #334155;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #e2e8f0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.option:hover {
+  border-color: #38bdf8;
+  background: #172554;
+  transform: translateX(4px);
+}
+
+/* Score completion view */
+.quiz-box p {
+  font-size: 1.15rem;
+  color: #94a3b8;
+  margin-top: 8px;
+}
+
+/* ==========================================
+   RESPONSIVE
+   ========================================== */
+@media (max-width: 480px) {
+  header {
+    padding: 20px;
+  }
+
+  header > section:last-of-type {
+    flex-direction: column;
+  }
+
+  header > section:last-of-type button {
+    width: 100%;
+  }
+}
