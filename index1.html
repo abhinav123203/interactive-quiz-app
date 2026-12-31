@@ -7,26 +7,72 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
+<header>
+    <article>
       <h2>Upload Your Quiz</h2>
-<label>the file should be in .json</label>
-<input
-    type="file"
-    id="quizFile"
-    accept=".json,application/json"
->
+      <label>the file should be in .json</label>
+      <input
+          type="file"
+          id="quizFile"
+          accept=".json,application/json">
 
-<button id="uploadBtn">
-    Generate Quiz
-</button>
-<div><h3>basic file structue</h3></div>
+      <button id="uploadBtn">UPLOAD</button>
+      <br><br>
+       <h3>basic file structue</h3>
+      <p>[["Q1", "Ans1", "Opt1", "Opt2"], ["Q2", "Ans2", "Opt1", "Opt2"]] </p></div>
+      <br>
+    </article>
+    <br>
 
-<div id="quizContainer"></div>
-<br><br><br><br>
-<hr>
-<footer>  <p>v1.0.0</p><p>&copy; 2026 Abhinav Kumar. All rights reserved.</p></footer>
-    </header>
-    <script src="js2.js">
-    </script>
+    <article>
+      <div class="question-builder">
+        <h2>Create Question</h2>
+
+        <div class="input-group" id="inputsContainer">
+          <input type="text" placeholder="Enter question" />
+          <input type="text" placeholder="Enter correct option" />
+          <input type="text" placeholder="Option 1" />
+          <input type="text" placeholder="Option 2" />
+        </div>
+
+        <div class="btn-row">
+          <button id="addOptionBtn" type="button">+ Add Option</button>
+          <button id="submitBtn" type="button">Submit</button>
+        </div>
+
+        <pre class="output" id="output"></pre>
+      </div>
+    </article>
+    <br>
+    <article>
+      <h2> Enter timing </h2>
+      <label class="radio-card">
+      <input  type="radio" name="time" value="per" checked />
+      <span class="custom-radio"></span>
+      <span class="label-text">per question</span>
+      </label>
+
+      <label class="radio-card">
+      <input type="radio" name="time" value="all" />
+      <span class="custom-radio"></span>
+      <span class="label-text">whole quizz</span>
+      </label>
+      <input id="timeip" type="time" step="1" value="00:00:30">
+    </article>
+    <br>
+    <hr>
+    <br>
+
+
+    <article>
+        <button id="generatebgtn" onclick="genera()">generate quizz</button>
+       
+    </article>
+
+    <div id="quizContainer"></div>
+</header>
+<script src="js2.js"></script>
+
+
 </body>
 </html>
